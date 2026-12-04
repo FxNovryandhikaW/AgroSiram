@@ -1,0 +1,186 @@
+/* ===== AgroSiram: gaya kustom (warna selaras dengan theme.py) ===== */
+
+/* ---------- Tata letak dasar ---------- */
+.block-container { padding-top: 1.5rem; padding-bottom: 3rem; max-width: 1200px; }
+#MainMenu, footer, [data-testid="stDecoration"] { visibility: hidden; height: 0; }
+[data-testid="stHeader"] { background: transparent; }
+h1 a, h2 a, h3 a, [data-testid="stHeaderActionElements"] { display: none !important; }
+
+/* ---------- Hero ---------- */
+.hero {
+  background: linear-gradient(135deg, #2E7D32, #1B4332);
+  color: #FAF6EC; padding: 1.6rem 2rem; border-radius: 20px; margin-bottom: 1.2rem;
+  display: flex; align-items: center; gap: 1.4rem;
+  box-shadow: 0 10px 30px rgba(27, 67, 50, .25); position: relative; overflow: hidden;
+}
+.hero::after {
+  content: ""; position: absolute; right: -60px; top: -60px; width: 220px; height: 220px;
+  border-radius: 50%; background: rgba(250, 246, 236, .07);
+}
+.hero-icon {
+  font-size: 2.6rem; background: rgba(250, 246, 236, .14); border-radius: 18px;
+  width: 4.4rem; height: 4.4rem; display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.hero-kicker {
+  text-transform: uppercase; letter-spacing: .12em; font-size: .75rem; font-weight: 700;
+  opacity: .85;
+}
+.hero h1 { margin: 0; padding: .1rem 0 .2rem 0; font-size: 2.2rem; color: #FAF6EC; font-weight: 800; }
+.hero p { margin: 0; font-size: 1.02rem; opacity: .95; }
+.hero-chips { margin-top: .7rem; display: flex; flex-wrap: wrap; gap: .4rem; }
+.hero-chip {
+  background: rgba(250, 246, 236, .16); border: 1px solid rgba(250, 246, 236, .25);
+  border-radius: 999px; padding: .15rem .7rem; font-size: .8rem;
+}
+
+/* ---------- Kartu ---------- */
+.card {
+  background: #fff; border-radius: 16px; padding: 1.2rem 1.4rem;
+  box-shadow: 0 4px 16px rgba(27, 67, 50, .10); border: 1px solid #F0E9D6;
+}
+.st-key-input_panel {
+  background: #fff; border-radius: 16px !important; padding: 1.1rem 1.3rem;
+  box-shadow: 0 4px 16px rgba(27, 67, 50, .10); border: 1px solid #F0E9D6 !important;
+}
+.panel-title { font-weight: 800; font-size: 1.05rem; color: #1B4332; margin: 0 0 .2rem 0; }
+.panel-sub { color: #6B7B73; font-size: .86rem; margin: 0 0 .4rem 0; }
+
+/* ---------- Kartu hasil ---------- */
+.result-label { color: #6B7B73; font-size: .85rem; font-weight: 700;
+                text-transform: uppercase; letter-spacing: .08em; }
+.z-row { display: flex; align-items: baseline; gap: .5rem; margin: .35rem 0 .6rem 0; flex-wrap: wrap; }
+.z-value { font-size: 3rem; font-weight: 800; line-height: 1; }
+.z-unit { font-size: 1.1rem; font-weight: 700; color: #6B7B73; }
+.badge {
+  display: inline-block; padding: .25rem .9rem; border-radius: 999px;
+  color: #fff; font-weight: 700; font-size: .95rem;
+}
+.input-chips { display: flex; flex-wrap: wrap; gap: .4rem; margin: .2rem 0 .9rem 0; }
+.input-chip {
+  background: #FAF6EC; border: 1px solid #F0E9D6; border-radius: 999px;
+  padding: .15rem .7rem; font-size: .82rem; color: #1B4332; font-weight: 600;
+}
+
+/* Indikator durasi 0-30 menit */
+.duration { margin: .4rem 0 .2rem 0; }
+.duration-track {
+  position: relative; height: 16px; border-radius: 999px; overflow: visible;
+  background: linear-gradient(90deg,
+    rgba(42,159,214,.18) 0%, rgba(42,159,214,.18) 33.33%,
+    rgba(46,125,50,.18) 33.33%, rgba(46,125,50,.18) 66.66%,
+    rgba(232,93,4,.18) 66.66%, rgba(232,93,4,.18) 100%);
+}
+.duration-fill { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 999px; }
+.duration-marker {
+  position: absolute; top: -5px; width: 26px; height: 26px; margin-left: -13px;
+  border-radius: 50%; background: #fff; border: 4px solid; box-shadow: 0 2px 6px rgba(0,0,0,.2);
+}
+.duration-scale { display: flex; justify-content: space-between; font-size: .75rem;
+                  color: #6B7B73; margin-top: .45rem; }
+.duration-zones { display: flex; font-size: .72rem; font-weight: 700; margin-top: .1rem; }
+.duration-zones span { flex: 1; text-align: center; }
+
+.reco {
+  display: flex; gap: .8rem; align-items: flex-start; background: #FAF6EC;
+  border-left: 5px solid; border-radius: 12px; padding: .8rem 1rem; margin-top: 1rem;
+}
+.reco-icon { font-size: 1.6rem; line-height: 1.2; }
+.reco p { margin: 0; font-size: .97rem; }
+.reco b { display: block; margin-bottom: .15rem; }
+
+.mini-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; margin-top: 1rem; }
+.mini-stat { background: #FAF6EC; border-radius: 12px; padding: .55rem .7rem; text-align: center; }
+.mini-stat .v { font-weight: 800; font-size: 1.15rem; color: #1B4332; }
+.mini-stat .k { font-size: .74rem; color: #6B7B73; }
+
+/* ---------- Tab ---------- */
+[data-testid="stTabs"] [role="tablist"] {
+  gap: .4rem; background: #F0E9D6; padding: .35rem; border-radius: 14px;
+  overflow-x: auto; scrollbar-width: none; border-bottom: none;
+}
+[data-testid="stTabs"] [role="tablist"]::-webkit-scrollbar { display: none; }
+[data-testid="stTab"] {
+  border-radius: 10px !important; padding: .48rem 1.05rem !important;
+  height: auto !important; white-space: nowrap; cursor: pointer;
+}
+[data-testid="stTab"] p { font-weight: 700 !important; font-size: .95rem !important; color: #1B4332; }
+[data-testid="stTab"][aria-selected="true"] {
+  background: #fff !important; box-shadow: 0 2px 8px rgba(27,67,50,.12);
+}
+[data-testid="stTab"][aria-selected="true"] p { color: #2E7D32 !important; }
+[data-baseweb="tab-highlight"], [data-baseweb="tab-border"] { display: none !important; }
+
+/* ---------- Tombol ---------- */
+.stButton > button { border-radius: 12px; font-weight: 700; border: 1px solid #2E7D32; }
+.stButton > button:hover { background: #2E7D32; color: #FAF6EC; }
+
+/* ---------- Expander, tabel, rumus ---------- */
+[data-testid="stExpander"] details {
+  background: #fff; border-radius: 16px; border: 1px solid #F0E9D6;
+  box-shadow: 0 4px 16px rgba(27, 67, 50, .08);
+}
+[data-testid="stExpander"] summary p { font-weight: 800; font-size: 1rem; }
+.katex-display { overflow-x: auto; overflow-y: hidden; padding: .3rem 0; }
+.step-title { font-weight: 800; color: #1B4332; margin: .8rem 0 .3rem 0; font-size: 1rem; }
+.section-title { font-weight: 800; color: #1B4332; font-size: 1.15rem; margin: .4rem 0 .2rem 0; }
+.section-sub { color: #6B7B73; font-size: .9rem; margin: 0 0 .8rem 0; }
+
+/* ---------- Matriks aturan 3x3 ---------- */
+.matrix { width: 100%; border-collapse: separate; border-spacing: 6px; table-layout: fixed; }
+.matrix th { font-size: .82rem; color: #1B4332; padding: .35rem; font-weight: 800; }
+.matrix th.corner { font-size: .72rem; color: #6B7B73; font-weight: 600; }
+.matrix th.row-head { text-align: left; }
+.matrix td {
+  border-radius: 12px; padding: .6rem .4rem; text-align: center; border: 2px solid transparent;
+  transition: transform .15s;
+}
+.matrix td .rid { font-size: .72rem; font-weight: 800; opacity: .75; }
+.matrix td .lbl { font-weight: 800; font-size: .95rem; }
+.matrix td .z { font-size: .75rem; opacity: .85; }
+.matrix td .alpha { display: inline-block; margin-top: .25rem; font-size: .72rem; font-weight: 800;
+                    background: #fff; border-radius: 999px; padding: .05rem .45rem; }
+.matrix td.fired { box-shadow: 0 6px 16px rgba(27, 67, 50, .22); transform: scale(1.03); }
+.legend-row { display: flex; flex-wrap: wrap; gap: .8rem; font-size: .8rem; color: #6B7B73; margin-top: .4rem; }
+.legend-dot { display: inline-block; width: .7rem; height: .7rem; border-radius: 50%; margin-right: .3rem;
+              vertical-align: middle; }
+
+/* ---------- Kartu ringkasan pengujian ---------- */
+.stat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: .8rem; margin-bottom: 1rem; }
+.stat-card { background: #fff; border-radius: 14px; padding: .8rem 1rem; border: 1px solid #F0E9D6;
+             box-shadow: 0 4px 12px rgba(27, 67, 50, .08); }
+.stat-card .v { font-size: 1.5rem; font-weight: 800; color: #1B4332; }
+.stat-card .k { font-size: .8rem; color: #6B7B73; }
+
+/* ---------- Sidebar ---------- */
+[data-testid="stSidebar"] { background: #F0E9D6; }
+.side-brand { font-size: 1.35rem; font-weight: 800; color: #1B4332; }
+.side-card { background: #FAF6EC; border-radius: 12px; padding: .7rem .85rem; margin: .5rem 0;
+             font-size: .85rem; border: 1px solid rgba(27,67,50,.08); }
+.side-card b { color: #1B4332; }
+.side-card ol, .side-card ul { margin: .2rem 0 0 1.1rem; padding: 0; }
+.side-card li { margin-bottom: .15rem; }
+.side-npm { color: #6B7B73; font-size: .78rem; }
+
+.app-footer { text-align: center; color: #6B7B73; font-size: .8rem; margin-top: 2rem; }
+
+/* ---------- Layar sempit ---------- */
+@media (max-width: 640px) {
+  .block-container { padding-left: .8rem; padding-right: .8rem; padding-top: 2.4rem; }
+  .hero { padding: 1.1rem 1.2rem; gap: .9rem; border-radius: 16px; }
+  .hero h1 { font-size: 1.6rem; }
+  .hero p { font-size: .9rem; }
+  .hero-icon { width: 3.2rem; height: 3.2rem; font-size: 1.9rem; }
+  .z-value { font-size: 2.4rem; }
+  .card, .st-key-input_panel { padding: 1rem; }
+  .stat-grid { grid-template-columns: repeat(2, 1fr); }
+  .step-title { margin-bottom: 1.5rem; }
+  .section-sub { margin-bottom: 1.4rem; }
+  .katex-display { font-size: .80rem; }
+  .matrix { border-spacing: 3px; }
+  .matrix td { padding: .45rem .15rem; }
+  .matrix td .lbl { font-size: .8rem; }
+  .matrix th { font-size: .7rem; padding: .2rem; }
+  [data-testid="stTab"] { padding: .4rem .7rem !important; }
+  [data-testid="stTab"] p { font-size: .85rem !important; }
+}
